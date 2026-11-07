@@ -779,6 +779,10 @@ html:not(.js) .lang a[aria-current="true"] { background: var(--text); }
 .shot-pair .shot { aspect-ratio: 4 / 3; }
 .shot-pair .shot img { height: 100%; object-fit: cover; }
 
+/* Apparel: portrait photos, product flats on their own light background */
+.shot-pair--tall .shot { aspect-ratio: 4 / 5; }
+.shot--flat { background: #d5d1c8; }
+
 /* Screen recording: plays on its own, silent, on a loop */
 .shot--video video {
   display: block;
