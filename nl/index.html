@@ -25,11 +25,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Fonts load without holding the page back: on a slow connection the text shows at once in a system font, then switches. -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Syne+Mono&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Syne+Mono&display=swap"></noscript>
+  <!-- Fonts are hosted on this site (folder fonts/, both licensed under the SIL Open Font License). Preload only the two files every visitor needs. -->
+  <link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/syne-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
   <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('lang-wipe'))document.documentElement.classList.add('lang-arriving')}catch(e){}</script>
 </head>
@@ -183,8 +181,9 @@
         </div>
       </div>
       <div class="phones reveal">
-        <figure class="phone"><div class="shot shot--phone"><img src="../images/work/chatbox-01.jpg" alt="Loopcoach: een loop verplaatsen rond een reisdag" width="900" height="1740" loading="lazy"></div><figcaption><span>01</span> Verandert de week, dan herwerkt hij het plan.</figcaption></figure>
-        <figure class="phone"><div class="shot shot--phone"><img src="../images/work/chatbox-02.jpg" alt="Loopcoach: feedback na een lange duurloop" width="900" height="1740" loading="lazy"></div><figcaption><span>02</span> Na een training leest hij de data en zegt hij hoe het ging.</figcaption></figure>
+        <figure class="phone"><div class="shot shot--phone"><img src="../images/work/chatbox-03.jpg" alt="Loopcoach: zaterdag en zondag omwisselen" width="900" height="1740" loading="lazy"></div><figcaption><span>01</span> Verandert de week, dan herwerkt hij het plan.</figcaption></figure>
+        <figure class="phone"><div class="shot shot--phone"><img src="../images/work/chatbox-04.jpg" alt="Loopcoach: feedback na een training op wedstrijdtempo" width="900" height="1740" loading="lazy"></div><figcaption><span>02</span> Na een training leest hij de data en zegt hij hoe het ging.</figcaption></figure>
+        <figure class="phone"><div class="shot shot--phone"><img src="../images/work/chatbox-05.jpg" alt="Loopcoach: de week die komt" width="900" height="1740" loading="lazy"></div><figcaption><span>03</span> Hij zet de week die komt op een rij, training per training.</figcaption></figure>
       </div>
     </article>
 
