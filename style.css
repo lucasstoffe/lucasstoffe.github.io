@@ -1194,6 +1194,13 @@ html:not(.js) .lang a[aria-current="true"] { background: var(--text); }
 
 a.copyright { transition: color var(--dur-fast) ease; }
 
+/* Legal business details and privacy note */
+.site-legal { margin-top: 1.25rem; font-size: 0.6875rem; line-height: 1.7; color: var(--muted); }
+.site-legal a { overflow-wrap: anywhere; }
+.site-legal summary { display: inline-block; cursor: pointer; list-style: none; text-decoration: underline; text-underline-offset: 3px; }
+.site-legal summary::-webkit-details-marker { display: none; }
+.site-legal-privacy { max-width: 72ch; margin-top: 0.5rem; }
+
 @media (hover: hover) and (pointer: fine) {
   a.copyright:hover { color: var(--text); }
 }
