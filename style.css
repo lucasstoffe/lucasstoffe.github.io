@@ -1480,3 +1480,23 @@ html.lang-arriving body::before {
   .link-out span[aria-hidden],
   .contact-ig span[aria-hidden] { transform: none !important; }
 }
+
+/* ---- Petals case: icon first, three month drawings, three design choices ---- */
+.petals-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 7rem); align-items: center; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.petals-icon { width: 100%; height: auto; }
+.petals-h { font: 400 1.35rem var(--font-title); margin: clamp(2.5rem, 5vw, 4rem) 0 0.75rem; }
+.petals-p { max-width: 60ch; margin-bottom: 1.5rem; line-height: 1.6; color: var(--soft); }
+.petals-rings { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); max-width: 780px; margin-bottom: 2.5rem; }
+.petals-ring { margin: 0; padding: clamp(0.5rem, 1.5vw, 1rem); background: var(--surface); }
+.petals-ring img { width: 100%; height: auto; }
+.petals-ring figcaption { font-size: 0.9rem; line-height: 1.45; color: var(--soft); }
+.petals-ring figcaption span { display: block; font: 0.68rem var(--font-mono); letter-spacing: var(--label-track); color: var(--muted); }
+.petals-choices { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.petals-choices li { border-top: 1px solid var(--border); padding-top: 1rem; }
+.petals-choices h4 { font: 400 1rem var(--font-title); margin-bottom: 0.5rem; }
+.petals-choices p { font-size: 0.95rem; line-height: 1.55; color: var(--soft); }
+@media (max-width: 700px) {
+  .petals-top, .petals-choices { grid-template-columns: 1fr; }
+  .petals-icon { max-width: 320px; }
+  .petals-ring figcaption { font-size: 0.75rem; }
+}
