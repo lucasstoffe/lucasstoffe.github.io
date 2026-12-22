@@ -720,6 +720,17 @@ html:not(.js) .lang a[aria-current="true"] { background: var(--text); }
 
 .shot--wide { grid-column: 1 / -1; }
 
+/* Watch face previews: 3 x 3 grid, round faces shown whole */
+.faces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.4rem, 1.2vw, 1rem);
+}
+
+.face { margin: 0; }
+
+.face img { display: block; width: 100%; height: auto; }
+
 /* Running coach — text left, three phone screens right */
 .case--split {
   display: grid;
