@@ -720,11 +720,15 @@ html:not(.js) .lang a[aria-current="true"] { background: var(--text); }
 
 .shot--wide { grid-column: 1 / -1; }
 
-/* Watch face previews: 3 x 3 grid, round faces shown whole */
+/* Watch face previews: 24 round faces, 6 across on desktop, 4 across on phones */
 .faces {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(0.4rem, 1.2vw, 1rem);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(0.25rem, 0.8vw, 0.75rem);
+}
+
+@media (max-width: 900px) {
+  .faces { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 .face { margin: 0; }
